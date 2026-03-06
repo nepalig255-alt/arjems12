@@ -1,0 +1,90 @@
+
+.font
+{
+font-family:Cooper Black; color:73CCB1; font-size:50px;
+}
+
+.center
+{
+text-align:Center
+}
+
+a {
+  text-decoration: none;   
+  color: 13ABC1;            
+}
+
+td {
+  text-align: center; font-family:Bahnschrift;
+}
+
+.web
+{
+font-family:Freestyle Script ; color:rgb(47, 65, 80); font-size:28px ;
+}
+.all
+{
+  font-family:Bahnschrift ; color:grey ; font-size:  28px; 
+}
+
+.welcome
+{
+  font-family:Berlin Sans FB ; font-size: 34px; color: rgb(46, 38, 51); margin-left:40px ;
+}
+
+.text
+{
+  font-family: Calibri; color: rgb(37, 51, 42); margin-right:100px ; margin-left: 60px; font-size: 18px; text-justify: auto; text-align: justify;
+}
+
+.d
+{
+  color: grey; font-family: Freestyle Script; font-size: 64px;
+}
+
+.lu
+{
+  font-family: Calibri; font-size:20px; margin-left:30px ; 
+}
+
+.date
+{
+  color: rgb(143, 143, 52); font-family:Berlin Sans FB;
+}
+
+.circle{
+width:200px;
+height:200px;
+border-radius:50%;
+}
+
+.t1
+{
+  text-align: left; 
+}
+
+li{
+  font-family: Calibri; color: rgb(37, 51, 42); margin-right:100px ; margin-left: 60px; font-size: 18px; text-justify: auto; text-align: justify;
+}
+
+.c{
+font-family: Calibri; color: rgb(37, 51, 42);  font-size: 18px; text-justify: auto; text-align: justify; text-align: center;
+}
+
+th
+{
+  text-align: center; font-family:Bahnschrift ; 
+}
+
+.navbar{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 0px;
+}
+
+.navbar a{
+  color: 13ABC1;
+  text-decoration: none;
+  margin: 10px;
+}
